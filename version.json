@@ -1,13 +1,13 @@
 {
     "success": true,
     "android": {
-        "version": "1.4.4",
-        "downloadUrl": "https://raw.githubusercontent.com/studioentaf-bit/akatoolsapp/main/AKA-AI-Tools-Pilot-v1.4.4.apk",
-        "changelog": "Pembaruan v1.4.4:\n1. Update Otomatis Langsung di Dalam Aplikasi (In-App Updater): Mengunduh APK terbaru langsung di dalam aplikasi dengan progress bar real-time (MB & persen) dan langsung memunculkan installer Android tanpa membuka browser eksternal.\n2. Auto-Resume Instalasi & Validasi APK: Otomatis melanjutkan pemasangan begitu izin 'Install dari sumber ini' diaktifkan, serta validasi integritas file APK sebelum pemasangan."
+        "version": "1.4.5",
+        "downloadUrl": "https://raw.githubusercontent.com/studioentaf-bit/akatoolsapp/main/AKA-AI-Tools-Pilot-v1.4.5.apk",
+        "changelog": "Pembaruan v1.4.5:\n1. Menu Baru Kelas & Worksheet di Sidebar Kiri: Akses langsung seluruh modul kelas belajar, e-book, dan worksheet interaktif dari admin dengan filter kategori, pencarian cepat, serta tampilan Grid/List.\n2. WebView Terintegrasi Multi-Akun Google Flow: Membuka materi di dalam aplikasi lengkap dengan pemilih akun Flow, unggah/unduh file dengan toast status, dan pencatatan ke Riwayat Unduhan."
     },
     "desktop": {
-        "version": "1.2.39",
-        "downloadUrl": "https://github.com/studioentaf-bit/akatoolsapp/releases/download/v1.2.39/AKA.AI.Tools.Pilot-v1.2.39.exe",
-        "changelog": "Pembaruan v1.2.39:\n1. Lisensi Pro Desktop All Fitur On: Membuka seluruh fitur (termasuk TikTok Downloader, Video Editor, Unlimited Akun & Unlimited Platform Kustom) untuk semua pemegang lisensi Pro Desktop.\n2. Tampilan Masa Aktif & Perpanjang Lisensi Langsung: Menampilkan masa aktif lisensi di bawah status lisensi serta tombol Perpanjang Lisensi langsung ke pembayaran QRIS (kecuali Lifetime).\n3. Mode List Prompt Premium & Notifikasi Upload/Download Canvas: Opsi tampilan Grid/List dengan thumbnail kecil di samping judul, notifikasi loading saat upload/download media Gemini Canvas, serta unduhan terpadu di Riwayat Unduhan.\n4. Custom Folder Download Media: Pengguna dapat memilih folder penyimpanan unduhan media sendiri di PC.\n5. Penghapusan Muse.ai & Pembaruan Tema Visual 3D Pastel Emerald (Light & Dark)."
+        "version": "1.2.40",
+        "downloadUrl": "https://github.com/studioentaf-bit/akatoolsapp/releases/download/v1.2.40/AKA.AI.Tools.Pilot-v1.2.40.exe",
+        "changelog": "Pembaruan v1.2.40:\n1. Menu Baru Kelas & Worksheet di Sidebar Kiri: Akses langsung seluruh modul kelas belajar, e-book, template, dan worksheet interaktif yang dikelola oleh Admin lengkap dengan filter kategori, pencarian cepat, serta tombol tampilan List/Grid.\n2. WebView2 Terintegrasi Multi-Akun & Unduhan: Membuka materi di dalam aplikasi dengan pemilih akun Google Flow, penyimpanan unduhan ke folder kustom, dan pencatatan ke Riwayat Unduhan."
     }
 }
